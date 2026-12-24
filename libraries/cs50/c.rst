@@ -38,7 +38,7 @@ By default, we install to ``/usr/local``. If you'd like to change the installati
 Environment Variables
 =====================
 
-For parity with `Visual Studio Code for CS50 </code/>`_ and `cli50 <cli50/>`_, you may want to set these environment variables:
+For parity with `Visual Studio Code for CS50 </code/>`_ and `cli50 </cli50/>`_, you may want to set these environment variables:
 
 .. code-block:: bash 
 
