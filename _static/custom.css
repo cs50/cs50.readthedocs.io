@@ -161,3 +161,15 @@ a.fa.fa-github {
 .rst-content section li ol {
     margin-bottom: 0;
 }
+
+/* Keep field lists (e.g., API parameters) within page */
+html.writer-html5 .rst-content dl.field-list {
+    grid-template-columns: max-content auto;
+}
+
+/* Stack field lists' labels above descriptions on small screens */
+@media (max-width: 992px) {
+    html.writer-html5 .rst-content dl.field-list {
+        grid-template-columns: minmax(0, 1fr);
+    }
+}

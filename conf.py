@@ -16,8 +16,10 @@ html_js_files = ["custom.js"]
 html_static_path = ["_static"]
 html_theme = "sphinx_rtd_theme"
 html_theme_options = {
+    "language_selector": False,
     "prev_next_buttons_location": False,
-    "sticky_navigation": False
+    "sticky_navigation": False,
+    "version_selector": False
 }
 html_title = "CS50 Docs"
 
