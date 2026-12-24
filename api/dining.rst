@@ -20,8 +20,8 @@ Getting Categories
 
     :statuscode 200: Always returned.
 
-    :>jsonarr integer id: A category's unique identifer. Usable as a primary key in a databse.
-    :>jsonarr string name: A category's name.
+    :resjsonarr integer id: A category's unique identifer. Usable as a primary key in a databse.
+    :resjsonarr string name: A category's name.
 
     **Example: Getting All Categories**
 
@@ -59,8 +59,8 @@ Getting a Category
     :statuscode 200: Returned if a category with **id** exists.
     :statuscode 404: Returned if no category with **id** exists.
 
-    :>json integer id: A category's unique identifer. Usable as a primary key in a databse.
-    :>json string name: A category's name.
+    :resjson integer id: A category's unique identifer. Usable as a primary key in a databse.
+    :resjson string name: A category's name.
 
     **Example: Getting Fresh Fruit**
 
@@ -97,8 +97,8 @@ Getting Locations
 
     :statuscode 200: Always returned.
 
-    :>jsonarr integer id: A location's unique identifer. Usable as a primary key in a databse.
-    :>jsonarr string name: A location's name.
+    :resjsonarr integer id: A location's unique identifer. Usable as a primary key in a databse.
+    :resjsonarr string name: A location's name.
 
     **Example: Getting All Locations**
 
@@ -136,8 +136,8 @@ Getting a Location
     :statuscode 200: Returned if a location with **id** exists.
     :statuscode 404: Returned if no location with **id** exists.
 
-    :>json integer id: A location's unique identifer. Usable as a primary key in a databse.
-    :>json string name: A location's name.
+    :resjson integer id: A location's unique identifer. Usable as a primary key in a databse.
+    :resjson string name: A location's name.
 
     **Example: Getting Annenberg Hall**
 
@@ -184,8 +184,8 @@ Getting Menus
     :statuscode 200: Returned if endpoint is used properly, even if no menus match the query parameters.
     :statuscode 400: Returned if endpoint isn't used properly.
 
-    :>jsonarr integer id: A recipe's unique identifer. Usable as a primary key in a databse.
-    :>jsonarr string name: A recipe's name.
+    :resjsonarr integer id: A recipe's unique identifer. Usable as a primary key in a databse.
+    :resjsonarr string name: A recipe's name.
 
     **Example: Getting Annenberg Hall's Lunch Menu for 2 December 2019**
 
@@ -222,8 +222,8 @@ Getting Recipes
 
     :statuscode 200: Always returned.
 
-    :>jsonarr integer id: A recipe's unique identifer. Usable as a primary key in a databse.
-    :>jsonarr string name: A recipe's name.
+    :resjsonarr integer id: A recipe's unique identifer. Usable as a primary key in a databse.
+    :resjsonarr string name: A recipe's name.
 
     **Example: Getting All Recipes**
 
@@ -261,8 +261,8 @@ Getting a Recipe
     :statuscode 200: Returned if a recipe with **id** exists.
     :statuscode 404: Returned if no recipe with **id** exists.
 
-    :>json integer id: A recipe's unique identifer. Usable as a primary key in a databse.
-    :>json string name: A recipe's name.
+    :resjson integer id: A recipe's unique identifer. Usable as a primary key in a databse.
+    :resjson string name: A recipe's name.
 
     **Example: Getting Kabocha Squash Soup**
 

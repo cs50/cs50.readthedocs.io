@@ -1,6 +1,6 @@
 # CS50 Time Converter
 
-CS50 Time Converter is a web app at [time.cs50.io](https://time.cs50.io/) that converts (dates and) times to users' own time zones, as might be helpful for deadlines and events for teachers and students in different time zones. Its landing page supports manual input in numerous [formats](#formats), and its [API](#api) allows for links to specific (dates and) times. It guesses a user's time zone on a user's first visit but allows for manual override, remembering a user's selection thereafter.
+CS50 Time Converter is a web app at [time.cs50.io](https://time.cs50.io/) that converts (dates and) times to users' own time zones, as might be helpful for deadlines and events for teachers and students in different time zones. Its landing page supports manual input in numerous [formats](#supported-formats), and its [API](#api) allows for links to specific (dates and) times. It guesses a user's time zone on a user's first visit but allows for manual override, remembering a user's selection thereafter.
 
 ## Supported Formats
 
@@ -84,7 +84,7 @@ CS50 Time Converter also supports URLs of the forms
 * `https://time.cs50.io/?start={start}&end={end}`
 * `https://time.cs50.io/?start={start}&end={end}&zone={zone}`
 
-where `start` and `end` are in any of the [formats](#formats) supported by CS50 Time Converter's landing page, and `zone` is any of the time zones supported by the same. Each of `{start}` and `{end}` will be assumed to be in `zone` unless a time zone or offset is specified in `{start}` or `{end}` itself. Values of `{start}` and `{end}` without a specified time zone or offset are assumed to be in America/New_York if no `zone` is provided.
+where `start` and `end` are in any of the [formats](#supported-formats) supported by CS50 Time Converter's landing page, and `zone` is any of the time zones supported by the same. Each of `{start}` and `{end}` will be assumed to be in `zone` unless a time zone or offset is specified in `{start}` or `{end}` itself. Values of `{start}` and `{end}` without a specified time zone or offset are assumed to be in America/New_York if no `zone` is provided.
 
 #### title
 

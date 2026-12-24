@@ -1,5 +1,3 @@
-import time
-
 exclude_patterns = ["README.md"]
 
 extensions = [
@@ -11,16 +9,17 @@ extensions = [
 ]
 
 html_css_files = [
-    "/_static/custom.css?" + str(round(time.time())),
+    "custom.css",
     "https://use.fontawesome.com/releases/v5.13.0/css/all.css"
 ]
-html_js_files = ["/_static/custom.js?" + str(round(time.time()))]
+html_js_files = ["custom.js"]
 html_static_path = ["_static"]
 html_theme = "sphinx_rtd_theme"
 html_theme_options = {
-    "display_version": False,
+    "language_selector": False,
     "prev_next_buttons_location": False,
-    "sticky_navigation": False
+    "sticky_navigation": False,
+    "version_selector": False
 }
 html_title = "CS50 Docs"
 
